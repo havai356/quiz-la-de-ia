@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Sustentabilidade | Seu Impacto no Planeta</title>
+    <meta name="description" content="Descubra como suas escolhas afetam o meio ambiente com nosso quiz científico.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/leaf-icon.png" type="image/png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sustentabilidade:<br><span>Qual o Seu Impacto no Planeta?</span></h1>
+            <p class="subtitle">Um quiz baseado em dados da ONU, IPCC e WWF</p>
+        </header>
+
+        <main>
+            <div class="quiz-box">
+                <div class="question-box animate-fade">
+                    <p id="question-text"></p>
+                </div>
+                
+                <div id="options-box" class="options-box"></div>
+                
+                <div class="result-box">
+                    <div id="result-text" class="result-text"></div>
+                    <div class="impact-bar">
+                        <div id="impact-fill" class="impact-fill"></div>
+                    </div>
+                    <button id="restart-btn" class="restart-btn">Refazer Quiz</button>
+                    <a id="share-btn" class="share-btn" target="_blank">Compartilhar</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Desenvolvido para conscientização ambiental 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
